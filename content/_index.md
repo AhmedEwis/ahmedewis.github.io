@@ -20,12 +20,10 @@ sections:
         - LLMs & RAG
         - Agentic AI
         - MLOps
-        - Docker & CI/CD
+        - Azure Cloud Architecture
         - Guardrails & Security
         - Data Governance
-        - Azure Networking
-        - Identity & Governance
-        - Azure Infrastructure
+        - Docker & CI/CD
       photo: images/ahmed-ewis.jpg
       badge: Microsoft Certified Architect
       buttons:
@@ -138,10 +136,7 @@ sections:
           items: [Python, R, SQL Server, NoSQL, scikit-learn, TensorFlow, PyTorch, Keras, Julia, Git]
         - name: Cloud & AI
           icon: fas fa-cloud
-          items: [Azure Cloud, Azure AI Foundry, Azure ML, Google Cloud, AWS SageMaker, LLMs, LangChain, Generative AI, Computer Vision]
-        - name: Azure Infrastructure & Administration
-          icon: fas fa-network-wired
-          items: [Entra ID & RBAC, Azure Policy & Governance, Virtual Networking, Storage, Compute & Containers, Azure Monitor, Backup & Recovery, Infrastructure Design]
+          items: [Azure Cloud, Azure AI Foundry, Azure ML, Azure Monitor, Entra ID & RBAC, Azure Networking, Google Cloud, AWS SageMaker, LLMs, LangChain, Generative AI, Computer Vision]
         - name: Back End & DevOps
           icon: fas fa-server
           items: [Flask, FastAPI, Docker, GitHub Actions, Heroku, Firebase, Supabase]

@@ -133,7 +133,8 @@ html { scroll-behavior: smooth; }
   color: transparent;
 }
 .ae-lead { color: #c9d6ee; font-size: 1.08rem; line-height: 1.7; max-width: 620px; margin-bottom: 22px; }
-.ae-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.ae-chips { display: grid; grid-template-columns: repeat(4, max-content); gap: 8px; margin-bottom: 28px; }
+.ae-chip { text-align: center; }
 .ae-chip {
   padding: 6px 12px;
   border-radius: 999px;
@@ -420,6 +421,7 @@ html { scroll-behavior: smooth; }
   .ae-grid, .ae-certs { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
+  .ae-chips { grid-template-columns: repeat(2, 1fr); }
   .home-section { padding: 64px 0; }
   .wg-ae-hero { padding: 96px 0 48px; }
   .ae-grid, .ae-certs, .ae-skills { grid-template-columns: 1fr; }
