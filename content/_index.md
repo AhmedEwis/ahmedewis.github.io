@@ -44,7 +44,7 @@ sections:
           label: Years in Data & AI
         - value: 10+
           label: Production ML Models
-        - value: 6
+        - value: 8
           label: Professional Certifications
         - value: Enterprise
           label: AI in Banking
@@ -61,7 +61,7 @@ sections:
       kicker: About
       heading: Turning complex data into measurable business value
       summary: |-
-        Microsoft Certified Data Scientist, Azure Solutions Architect, and Azure AI Apps and Agents Developer with over 6 years of experience delivering secure, scalable, AI-driven cloud solutions. As a Data Scientist and AI Solution Architect, I specialize in generative AI, agentic solutions, Azure architecture, and transforming complex data challenges into measurable business value. I combine strong analytics, technical leadership, and stakeholder communication to drive innovation and organizational growth.
+        Microsoft Certified Data Scientist, Azure Solutions Architect, Azure Administrator, and Azure AI Apps and Agents Developer with over 6 years of experience delivering secure, scalable, AI-driven cloud solutions. As a Data Scientist and AI Solution Architect, I specialize in generative AI, agentic solutions, Azure architecture, and transforming complex data challenges into measurable business value. I combine strong analytics, technical leadership, and stakeholder communication to drive innovation and organizational growth.
       interests:
         - Data Science
         - Artificial Intelligence
@@ -235,6 +235,20 @@ sections:
       kicker: Credentials
       heading: Certifications
       items:
+        - code: AZ-305
+          title: Azure Solutions Architect Expert
+          issuer: Microsoft
+          issuer_key: microsoft
+          icon: fab fa-microsoft
+          year: 2026
+          url: https://learn.microsoft.com/en-us/users/ahmedewis95/credentials/certification/azure-solutions-architect?tab=credentials-tab
+        - code: AZ-104
+          title: Azure Administrator Associate
+          issuer: Microsoft
+          issuer_key: microsoft
+          icon: fab fa-microsoft
+          year: 2026
+          url: https://learn.microsoft.com/en-us/users/ahmedewis95/credentials/certification/azure-administrator?tab=credentials-tab
         - code: AB-100
           title: Agentic AI Business Solutions Architect Expert
           issuer: Microsoft
