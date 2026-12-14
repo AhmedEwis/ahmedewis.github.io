@@ -23,6 +23,9 @@ sections:
         - Docker & CI/CD
         - Guardrails & Security
         - Data Governance
+        - Azure Networking
+        - Identity & Governance
+        - Azure Infrastructure
       photo: images/ahmed-ewis.jpg
       badge: Microsoft Certified Architect
       buttons:
@@ -136,6 +139,9 @@ sections:
         - name: Cloud & AI
           icon: fas fa-cloud
           items: [Azure Cloud, Azure AI Foundry, Azure ML, Google Cloud, AWS SageMaker, LLMs, LangChain, Generative AI, Computer Vision]
+        - name: Azure Infrastructure & Administration
+          icon: fas fa-network-wired
+          items: [Entra ID & RBAC, Azure Policy & Governance, Virtual Networking, Storage, Compute & Containers, Azure Monitor, Backup & Recovery, Infrastructure Design]
         - name: Back End & DevOps
           icon: fas fa-server
           items: [Flask, FastAPI, Docker, GitHub Actions, Heroku, Firebase, Supabase]
@@ -240,14 +246,14 @@ sections:
           issuer: Microsoft
           issuer_key: microsoft
           icon: fab fa-microsoft
-          year: 2026
+          year: Dec 2026
           url: https://learn.microsoft.com/en-us/users/ahmedewis95/credentials/certification/azure-solutions-architect?tab=credentials-tab
         - code: AZ-104
           title: Azure Administrator Associate
           issuer: Microsoft
           issuer_key: microsoft
           icon: fab fa-microsoft
-          year: 2026
+          year: Dec 2026
           url: https://learn.microsoft.com/en-us/users/ahmedewis95/credentials/certification/azure-administrator?tab=credentials-tab
         - code: AB-100
           title: Agentic AI Business Solutions Architect Expert
