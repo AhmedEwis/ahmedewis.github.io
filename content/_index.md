@@ -45,7 +45,7 @@ sections:
           label: Years in Data & AI
         - value: 10+
           label: Production ML Models
-        - value: 8
+        - value: 10
           label: Professional Certifications
         - value: Enterprise
           label: AI in Banking
@@ -292,6 +292,20 @@ sections:
           icon: fas fa-award
           year: 2020
           url: https://www.coursera.org/account/accomplishments/specialization/certificate/YK5XBQKN4UKV
+        - code: DSS ML
+          title: ML Practitioner Certificate
+          issuer: Dataiku Academy
+          issuer_key: dataiku
+          icon: fas fa-project-diagram
+          year: 2022
+          url: https://verify.skilljar.com/c/79xgnqcdzous
+        - code: DSS
+          title: Core Designer Certificate
+          issuer: Dataiku Academy
+          issuer_key: dataiku
+          icon: fas fa-project-diagram
+          year: 2022
+          url: https://verify.skilljar.com/c/c7qkwxvamrox
       courses:
         - title: Machine Learning
           issuer: Stanford University · Coursera
