@@ -241,14 +241,14 @@ sections:
           issuer: Microsoft
           issuer_key: microsoft
           icon: fab fa-microsoft
-          year: Dec 2026
+          year: 2026
           url: https://learn.microsoft.com/en-us/users/ahmedewis95/credentials/certification/azure-solutions-architect?tab=credentials-tab
         - code: AZ-104
           title: Azure Administrator Associate
           issuer: Microsoft
           issuer_key: microsoft
           icon: fab fa-microsoft
-          year: Dec 2026
+          year: 2026
           url: https://learn.microsoft.com/en-us/users/ahmedewis95/credentials/certification/azure-administrator?tab=credentials-tab
         - code: AB-100
           title: Agentic AI Business Solutions Architect Expert
