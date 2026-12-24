@@ -212,8 +212,8 @@ sections:
               dates: Aug 2018 – Jan 2022
               points:
                 - End-to-end tendering (CAPT)
-                - KNPC, KOC, EQUATE & KIPIC
-                - Won KWD 5M supply contract
+                - MEW, KNPC, KOC, EQUATE & KIPIC
+                - Won KWD 4.1M MEW contract
                 - 5 manufacturer agencies
         - name: Kuwait University
           mark: KU
