@@ -208,13 +208,13 @@ sections:
           location: Kuwait
           period: Aug 2018 – Jan 2022
           roles:
-            - title: Chemical Engineer
+            - title: Business Development Engineer
               dates: Aug 2018 – Jan 2022
               points:
-                - Data analysis & forecasting
-                - Costing sheets & pricing
-                - Tendering
-                - Technical documentation
+                - End-to-end tendering (CAPT)
+                - Oil & gas clients (KNPC, KOC, KOTC, KIPIC)
+                - Supplier pre-qualification
+                - Pricing & forecasting sheets
         - name: Kuwait University
           mark: KU
           tone: teal
