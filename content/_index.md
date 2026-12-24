@@ -212,9 +212,9 @@ sections:
               dates: Aug 2018 – Jan 2022
               points:
                 - End-to-end tendering (CAPT)
-                - Oil & gas clients (KNPC, KOC, KOTC, KIPIC)
-                - Supplier pre-qualification
-                - Pricing & forecasting sheets
+                - KNPC, KOC, EQUATE & KIPIC
+                - Won KWD 5M supply contract
+                - 5 manufacturer agencies
         - name: Kuwait University
           mark: KU
           tone: teal
